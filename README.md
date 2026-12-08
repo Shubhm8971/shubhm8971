@@ -1,20 +1,32 @@
-# Hi, I'm Shubh Mittal 👋
+### Hi there, I'm Shubh Mittal 👋
 
-### 🤖 AI/ML Engineering Student | Full-Stack Developer
-I am currently pursuing my B.Tech in CSE (AI & ML) at AKGEC. I specialize in building intelligent, user-centric applications combining machine learning backends with modern interfaces.
+I'm a **B.Tech Computer Science & Engineering (AI & ML)** student at **Ajay Kumar Garg Engineering College (AKGEC)**, passionate about building intelligent, data-driven applications and exploring software development.
 
-- 🔭 **Current Focus:** Deep diving into Natural Language Processing (NLP) & Real-time APIs.
-- 🎓 **Education:** B.Tech in CSE AI & ML, AKGEC (2025 - 2029) | Alumnus of DPSG International.
-- 🏆 **Achievements:** NPTEL Topper (Top 2% - IIT Kanpur).
-- 💬 **Ask me about:** Python, Flask, React Native, and Deep Learning.
-- 📫 **Connect with me:** [LinkedIn] (https://www.linkedin.com/in/shubhmittal8971/)
+- 🎓 **Education:** B.Tech in CSE (AI & ML) @ AKGEC (2025–2029)
+- 🏆 **Achievements:** NPTEL Elite + Top 2% Course Topper | Meta Certified
+- 🌱 **Currently Learning:** Python, Data Structures & Algorithms, Machine Learning Foundations, and Web/Mobile Development
+- 💡 **Campus Involvement:** Student Coordinator @ AKGEC IDEA Lab
+- 📫 **Connect with me:** [LinkedIn](www.linkedin.com/in/shubhmittal8971)
 
 ---
 
 ### 🛠️ Tech Stack & Tools
 
-- **Languages:** Python, JavaScript, C
-- **Frameworks & Libs:** Flask, React Native, PyTorch, TensorFlow, NumPy, Pandas
-- **Databases & Tools:** Git, GitHub, Docker, SQL
+**Languages:**
+![Python](https://shields.io)
+![C](https://shields.io)
+![C++](https://shields.io)
+![HTML5](https://shields.io)
+![CSS3](https://shields.io)
+![JavaScript](https://shields.io)
+
+**Tools & Platforms:**
+![Git](https://shields.io)
+![GitHub](https://shields.io)
+![VS Code](https://shields.io)
 
 ---
+
+### 📊 GitHub Activity
+
+![Shubh's GitHub Stats](https://vercel.app)
