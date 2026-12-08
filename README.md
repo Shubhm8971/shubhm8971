@@ -5,7 +5,7 @@ I'm a **B.Tech Computer Science & Engineering (AI & ML)** student at **Ajay Kuma
 - 🎓 **Education:** B.Tech in CSE (AI & ML) @ AKGEC (2025–2029)
 - 🏆 **Achievements:** NPTEL Elite + Top 2% Course Topper | Meta Certified
 - 💡 **Campus Involvement:** Student Coordinator @ AKGEC IDEA Lab
-- 📫 **Connect with me:** [LinkedIn] (www.linkedin.com/in/shubhmittal8971)
+- 📫 **Connect with me:** [LinkedIn](www.linkedin.com/in/shubhmittal8971)
 
 ---
 
