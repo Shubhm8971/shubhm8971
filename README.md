@@ -1,10 +1,9 @@
 ### Hi there, I'm Shubh Mittal 👋
 
-I'm a **B.Tech Computer Science & Engineering (AI & ML)** student at **Ajay Kumar Garg Engineering College (AKGEC)**, passionate about building intelligent, data-driven applications and exploring software development.
+I'm a **B.Tech Computer Science & Engineering (AI & ML)** student at **Ajay Kumar Garg Engineering College (AKGEC)**, building privacy-first AI tools, full-stack web applications, and data-driven software.
 
 - 🎓 **Education:** B.Tech in CSE (AI & ML) @ AKGEC (2025–2029)
 - 🏆 **Achievements:** NPTEL Elite + Top 2% Course Topper | Meta Certified
-- 🌱 **Currently Learning:** Python, Data Structures & Algorithms, Machine Learning Foundations, and Web/Mobile Development
 - 💡 **Campus Involvement:** Student Coordinator @ AKGEC IDEA Lab
 - 📫 **Connect with me:** [LinkedIn](https://linkedin.com)
 
@@ -14,11 +13,18 @@ I'm a **B.Tech Computer Science & Engineering (AI & ML)** student at **Ajay Kuma
 
 | Category | Technologies |
 | :--- | :--- |
-| **Languages** | `Python` · `C` · `C++` · `HTML5` · `CSS3` · `JavaScript` |
-| **Tools & Platforms** | `Git` · `GitHub` · `VS Code` |
-| **Focus Areas** | `Artificial Intelligence` · `Machine Learning` · `Data Science` |
+| **Languages** | `Python` · `TypeScript` · `JavaScript` · `C++` · `C` · `Kotlin` · `HTML5` · `CSS3` |
+| **Frameworks & AI** | `React` · `Chrome Built-in AI (Gemini Nano)` · `Machine Learning` |
+| **Databases & Tools** | `PostgreSQL` · `Git` · `GitHub` · `VS Code` |
 
 ---
 
-### 📌 Featured Projects
-*Coming soon — currently building my first AI/ML and development projects!*
+### 📌 Featured Repositories
+
+| Project | Description | Tech Stack |
+| :--- | :--- | :--- |
+| **[offline-ai-extension](https://github.com)** | Privacy-focused Chrome extension running on-device via Chrome's built-in AI APIs & Gemini Nano to summarize, translate, proofread, and rewrite web content offline. | `JavaScript` · `Gemini Nano` · `Chrome AI APIs` |
+| **[smart-railway-system](https://github.com)** | End-to-end railway management and routing system integrating core C++ data structures & algorithms with a full-stack web interface. | `React` · `Python` · `PostgreSQL` · `C++ DSA` |
+| **[smart_study_predictor](https://github.com)** | Predictive machine learning application analyzing study metrics to forecast academic performance. | `Python` · `Machine Learning` |
+| **[CosmicQuery](https://github.com)** | Interactive TypeScript application built for streamlined data querying and exploration. | `TypeScript` |
+| **[pilot-print](https://github.com)** | Native Kotlin application engineered for fast, reliable print workflow management. | `Kotlin` |
