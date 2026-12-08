@@ -6,27 +6,19 @@ I'm a **B.Tech Computer Science & Engineering (AI & ML)** student at **Ajay Kuma
 - 🏆 **Achievements:** NPTEL Elite + Top 2% Course Topper | Meta Certified
 - 🌱 **Currently Learning:** Python, Data Structures & Algorithms, Machine Learning Foundations, and Web/Mobile Development
 - 💡 **Campus Involvement:** Student Coordinator @ AKGEC IDEA Lab
-- 📫 **Connect with me:** [LinkedIn](www.linkedin.com/in/shubhmittal8971)
+- 📫 **Connect with me:** [LinkedIn](https://linkedin.com)
 
 ---
 
 ### 🛠️ Tech Stack & Tools
 
-**Languages:**
-![Python](https://shields.io)
-![C](https://shields.io)
-![C++](https://shields.io)
-![HTML5](https://shields.io)
-![CSS3](https://shields.io)
-![JavaScript](https://shields.io)
-
-**Tools & Platforms:**
-![Git](https://shields.io)
-![GitHub](https://shields.io)
-![VS Code](https://shields.io)
+| Category | Technologies |
+| :--- | :--- |
+| **Languages** | `Python` · `C` · `C++` · `HTML5` · `CSS3` · `JavaScript` |
+| **Tools & Platforms** | `Git` · `GitHub` · `VS Code` |
+| **Focus Areas** | `Artificial Intelligence` · `Machine Learning` · `Data Science` |
 
 ---
 
-### 📊 GitHub Activity
-
-![Shubh's GitHub Stats](https://vercel.app)
+### 📌 Featured Projects
+*Coming soon — currently building my first AI/ML and development projects!*
